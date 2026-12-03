@@ -1,1 +1,286 @@
-:root{font-family:system-ui,-apple-system,"Microsoft YaHei",sans-serif;color:#172b2a;background:#f2f5f3;font-synthesis:none}*{box-sizing:border-box}body{margin:0}main{max-width:760px;margin:auto;padding:28px 18px 110px}header,.tasktop,.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:12px}h1{font-size:32px;margin:8px 0}h2{font-size:19px}p{overflow-wrap:anywhere}header p,small{color:#62736e}header small{letter-spacing:2px;font-size:11px}.hero{background:#173d35;color:white;padding:26px;border-radius:22px;text-align:center;margin:20px 0 12px}.hero small{color:#c5d9d1}.hero strong,.number{display:block;font-size:64px;letter-spacing:4px;font-variant-numeric:tabular-nums}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stats div,article,form{background:white;border:1px solid #dce5df;border-radius:15px;padding:16px}.stats div{text-align:center;font-size:13px;color:#62736e}.stats b{display:block;font-size:28px;color:#173d35}nav,.actions,.settings{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}button,select,input,textarea{font:inherit;border:1px solid #cad8d0;border-radius:10px;padding:10px 13px;background:white;color:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}article{margin:10px 0}article p{margin:10px 0}.tasktop b{font-size:22px}.pill{font-size:12px;padding:6px 10px;border-radius:20px;white-space:nowrap;background:#e5e9e7}.pending{background:#fff0d6;color:#87520c}.processing{background:#dceaff;color:#2354a0}.completed{background:#d9f0e2;color:#17613a}.cancelled{color:#64736e}.floating{position:fixed;bottom:24px;right:max(20px,calc((100vw - 760px)/2 + 20px));background:#173d35;color:white;border:0;border-radius:40px;padding:16px 28px;font-weight:bold;box-shadow:0 6px 22px #173d3540}.overlay{position:fixed;inset:0;background:#142a2680;display:grid;place-items:center;padding:20px}.dialog{background:white;border-radius:20px;padding:24px;width:min(100%,420px);display:grid;gap:12px}.dialog h2,.dialog p{margin:0}textarea{min-height:100px;resize:vertical}form{display:grid;gap:12px}aside{background:#fff0d6;padding:12px;border-radius:10px;margin:12px 0;overflow-wrap:anywhere}.empty{text-align:center;padding:30px;color:#62736e}.feedback{background:#edf5ef;padding:10px;border-radius:8px}@media(max-width:400px){h1{font-size:26px}.stats div{padding:10px 4px}}
+:root {
+    font-family: system-ui, -apple-system, "Microsoft YaHei", sans-serif;
+    color: #172b2a;
+    background: #f2f5f3;
+    font-synthesis: none
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0
+}
+
+main {
+    max-width: 760px;
+    margin: auto;
+    padding: 28px 18px 110px
+}
+
+header,
+.tasktop,
+.sectionhead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px
+}
+
+h1 {
+    font-size: 32px;
+    margin: 8px 0
+}
+
+h2 {
+    font-size: 19px
+}
+
+p {
+    overflow-wrap: anywhere
+}
+
+header p,
+small {
+    color: #62736e
+}
+
+header small {
+    letter-spacing: 2px;
+    font-size: 11px
+}
+
+.hero {
+    background: #173d35;
+    color: white;
+    padding: 26px;
+    border-radius: 22px;
+    text-align: center;
+    margin: 20px 0 12px
+}
+
+.hero small {
+    color: #c5d9d1
+}
+
+.hero strong,
+.number {
+    display: block;
+    font-size: 64px;
+    letter-spacing: 4px;
+    font-variant-numeric: tabular-nums
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px
+}
+
+.stats div,
+article,
+form {
+    background: white;
+    border: 1px solid #dce5df;
+    border-radius: 15px;
+    padding: 16px
+}
+
+.stats div {
+    text-align: center;
+    font-size: 13px;
+    color: #62736e
+}
+
+.stats b {
+    display: block;
+    font-size: 28px;
+    color: #173d35
+}
+
+nav,
+.actions,
+.settings {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 16px 0
+}
+
+button,
+select,
+input,
+textarea {
+    font: inherit;
+    border: 1px solid #cad8d0;
+    border-radius: 10px;
+    padding: 10px 13px;
+    background: white;
+    color: inherit
+}
+
+button {
+    cursor: pointer
+}
+
+button:disabled {
+    opacity: .45;
+    cursor: not-allowed
+}
+
+article {
+    margin: 10px 0
+}
+
+article p {
+    margin: 10px 0
+}
+
+.tasktop b {
+    font-size: 22px
+}
+
+.pill {
+    font-size: 12px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    white-space: nowrap;
+    background: #e5e9e7
+}
+
+.pending {
+    background: #fff0d6;
+    color: #87520c
+}
+
+.processing {
+    background: #dceaff;
+    color: #2354a0
+}
+
+.completed {
+    background: #d9f0e2;
+    color: #17613a
+}
+
+.cancelled {
+    color: #64736e
+}
+
+.floating {
+    position: fixed;
+    bottom: 24px;
+    right: max(20px, calc((100vw - 760px)/2 + 20px));
+    background: #173d35;
+    color: white;
+    border: 0;
+    border-radius: 40px;
+    padding: 16px 28px;
+    font-weight: bold;
+    box-shadow: 0 6px 22px #173d3540
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: #142a2680;
+    display: grid;
+    place-items: center;
+    padding: 20px
+}
+
+.dialog {
+    background: white;
+    border-radius: 20px;
+    padding: 24px;
+    width: min(100%, 420px);
+    display: grid;
+    gap: 12px
+}
+
+.dialog h2,
+.dialog p {
+    margin: 0
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical
+}
+
+form {
+    display: grid;
+    gap: 12px
+}
+
+aside {
+    background: #fff0d6;
+    padding: 12px;
+    border-radius: 10px;
+    margin: 12px 0;
+    overflow-wrap: anywhere
+}
+
+.empty {
+    text-align: center;
+    padding: 30px;
+    color: #62736e
+}
+
+.feedback {
+    background: #edf5ef;
+    padding: 10px;
+    border-radius: 8px
+}
+
+@media(max-width:400px) {
+    h1 {
+        font-size: 26px
+    }
+
+    .stats div {
+        padding: 10px 4px
+    }
+}
+
+.field-label {
+    font-size: 14px;
+    font-weight: 600
+}
+
+.dialog input,
+.dialog textarea {
+    width: 100%;
+    min-width: 0
+}
+
+.dialog {
+    max-height: calc(100dvh - 40px);
+    overflow-y: auto
+}
+
+.request-example {
+    background: #edf5ef;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #405b50
+}
+
+.requester-info {
+    font-size: 13px;
+    color: #62736e;
+    margin-top: 10px
+}
+
+.requester-info strong {
+    color: #173d35
+}
+
+.current-requester {
+    font-size: 14px;
+    color: #c5d9d1;
+    margin-top: 8px
+}
